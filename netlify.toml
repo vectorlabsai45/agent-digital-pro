@@ -1,14 +1,38 @@
 [build]
   publish = "."
 
+# ── Headers globales ──
 [[headers]]
   for = "/*"
   [headers.values]
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
-    Cache-Control = "public, max-age=31536000"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
 
+# ── index.html: sin caché (siempre fresco) ──
 [[headers]]
   for = "/index.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# ── Assets estáticos: caché larga ──
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# ── Contextos de deploy ──
+[context.production]
+  publish = "."
+
+[context.branch-deploy]
+  publish = "."
+
+[context.deploy-preview]
+  publish = "."

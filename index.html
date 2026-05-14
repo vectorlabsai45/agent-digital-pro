@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGenT Digital Pro — Páginas Web que Convierten</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="bg-glow bg-glow-tl"></div>
+  <div class="bg-glow bg-glow-br"></div>
+  <div class="bg-glow bg-glow-mid"></div>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <div class="logo">⟨ AGenT Digital Pro ⟩</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#planes">Planes</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="#contacto" class="btn-nav">Contactar</a>
+    <div class="nav-toggle" id="navToggle" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <div id="inicio" style="position:relative; z-index:1;">
+    <div class="hero">
+      <div class="hero-badge">✦ Entrega en 3–7 días hábiles</div>
+      <h1>Tu negocio merece una<br /><span>presencia web que vende</span></h1>
+      <p>Landing pages y sitios web profesionales, rápidos y optimizados para convertir visitantes en clientes reales.</p>
+      <div class="hero-ctas">
+        <a href="#planes" class="btn-primary">Ver planes y precios</a>
+        <a href="#servicios" class="btn-outline">Ver servicios</a>
+      </div>
+      <span class="hero-stars hs1">✦</span>
+      <span class="hero-stars hs2">✧</span>
+      <span class="hero-stars hs3">✦</span>
+      <span class="hero-stars hs4">✧</span>
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- ── SERVICIOS ── -->
+  <section id="servicios" class="section">
+    <h2 class="section-title">¿Qué ofrecemos?</h2>
+    <p class="section-sub">Diseñamos tu presencia web desde cero — rápida, mobile-first y lista para convertir.</p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🚀</div>
+        <h3>Landing Pages</h3>
+        <p>Una sola página de alto impacto para captar leads, vender productos o presentar tu servicio. Sin WordPress, código limpio que carga en menos de 2 segundos.</p>
+        <div class="service-tags">
+          <span class="tag">1 página</span>
+          <span class="tag">Formulario</span>
+          <span class="tag">SEO básico</span>
+          <span class="tag">Mobile-first</span>
+          <span class="tag">Entrega en 3 días</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌐</div>
+        <h3>Páginas Web</h3>
+        <p>Sitio web completo con múltiples secciones: Inicio, Nosotros, Servicios, Portfolio y Contacto. Ideal para negocios que necesitan una presencia digital completa.</p>
+        <div class="service-tags">
+          <span class="tag">Varias secciones</span>
+          <span class="tag">Navegación</span>
+          <span class="tag">Formulario</span>
+          <span class="tag">SEO básico</span>
+          <span class="tag">Entrega en 7 días</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🛡️</div>
+        <h3>Hosting + Mantenimiento</h3>
+        <p>Hosting rápido, SSL, dominio propio y soporte técnico. Nos encargamos de que tu sitio esté siempre en línea y actualizado. Planes mensuales o anuales.</p>
+        <div class="service-tags">
+          <span class="tag">Hosting incluido</span>
+          <span class="tag">SSL gratis</span>
+          <span class="tag">Actualizaciones</span>
+          <span class="tag">Soporte técnico</span>
+          <span class="tag">Mensual o anual</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">✏️</div>
+        <h3>Actualización de Web</h3>
+        <p>¿Ya tenés una página pero necesitás renovarla? Actualizamos el contenido, mejoramos el diseño, optimizamos la velocidad o hacemos un rediseño completo.</p>
+        <div class="service-tags">
+          <span class="tag">Rediseño</span>
+          <span class="tag">Nuevas secciones</span>
+          <span class="tag">Optimización</span>
+          <span class="tag">Presupuesto a medida</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── PLANES ── -->
+  <section id="planes" class="pricing-section">
+    <div class="pricing-inner">
+      <h2 class="section-title">Nuestros Planes</h2>
+      <p class="section-sub">Precios claros y sin sorpresas. Elegí el plan que necesitás.</p>
+
+      <!-- TOGGLE PRINCIPAL -->
+      <div class="toggle-wrap">
+        <div class="toggle-pill">
+          <button class="toggle-btn active" data-target="landing">Landing Page</button>
+          <button class="toggle-btn" data-target="web">Página Web</button>
+          <button class="toggle-btn" data-target="actualizar">Actualizar Web</button>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+           LANDING PAGE
+      ══════════════════════════════════════ -->
+      <div class="pricing-group active" id="group-landing">
+
+        <!-- Sub-toggle mensual / anual para el plan con hosting -->
+        <div class="sub-toggle-wrap">
+          <div class="sub-toggle-pill">
+            <button class="sub-toggle-btn active" data-period="mensual">Mensual</button>
+            <button class="sub-toggle-btn" data-period="anual">Anual <span class="saving-badge">2 meses gratis</span></button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+
+          <!-- Card 1: Solo landing (precio fijo, sin sub-toggle) -->
+          <div class="price-card">
+            <p class="plan-name">Solo Landing Page</p>
+            <p class="plan-tag">Entrega del código · Pago único</p>
+            <div class="plan-price"><sup>$</sup>80</div>
+            <p class="plan-price-note">USD · pago único</p>
+            <p class="plan-recurrence">Sin cuota mensual</p>
+            <a href="#contacto" class="btn-card btn-card-ghost">Contratar</a>
+            <ul class="feature-list">
+              <li><span class="check"></span>Hasta 5 secciones</li>
+              <li><span class="check"></span>Diseño personalizado</li>
+              <li><span class="check"></span>Formulario de contacto</li>
+              <li><span class="check"></span>100% responsive</li>
+              <li><span class="check"></span>SEO básico configurado</li>
+              <li><span class="check"></span>Código listo para subir</li>
+              <li><span class="check"></span>Entrega en 3 días hábiles</li>
+              <li><span class="check"></span>2 rondas de revisión</li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Landing + Hosting & Mant. (precio cambia con sub-toggle) -->
+          <div class="price-card featured">
+            <div class="featured-badge">⭐ Más popular</div>
+            <p class="plan-name">Landing + Hosting & Mantenimiento</p>
+            <p class="plan-tag">Todo incluido · Sin preocupaciones</p>
+
+            <!-- Precio MENSUAL -->
+            <div class="price-display price-mensual active">
+              <div class="plan-price"><sup>$</sup>80</div>
+              <p class="plan-price-note">USD · pago único inicial</p>
+              <p class="plan-recurrence">+ $35 / mes</p>
+            </div>
+
+            <!-- Precio ANUAL -->
+            <div class="price-display price-anual">
+              <div class="plan-price"><sup>$</sup>80</div>
+              <p class="plan-price-note">USD · pago único inicial</p>
+              <p class="plan-recurrence">+ $336 / año <small style="font-weight:400; font-size:.8em;">(~$28/mes)</small></p>
+              <p class="plan-saving">Ahorrás $84 vs. mensual</p>
+            </div>
+
+            <a href="#contacto" class="btn-card btn-card-solid">Contratar</a>
+            <ul class="feature-list">
+              <li><span class="check"></span>Todo lo de Solo Landing Page</li>
+              <li><span class="check"></span>Hosting rápido incluido</li>
+              <li><span class="check"></span>Certificado SSL gratis</li>
+              <li><span class="check"></span>Dominio propio (primer año)</li>
+              <li><span class="check"></span>Actualizaciones de contenido</li>
+              <li><span class="check"></span>Cambios menores incluidos</li>
+              <li><span class="check"></span>Backups automáticos</li>
+              <li><span class="check"></span>Soporte con respuesta en 24 hs</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+           PÁGINA WEB
+      ══════════════════════════════════════ -->
+      <div class="pricing-group" id="group-web">
+
+        <!-- Sub-toggle mensual / anual -->
+        <div class="sub-toggle-wrap">
+          <div class="sub-toggle-pill">
+            <button class="sub-toggle-btn active" data-period="mensual">Mensual</button>
+            <button class="sub-toggle-btn" data-period="anual">Anual <span class="saving-badge">2 meses gratis</span></button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+
+          <!-- Card 1: Solo web (precio fijo) -->
+          <div class="price-card">
+            <p class="plan-name">Solo Página Web</p>
+            <p class="plan-tag">Entrega del código · Pago único</p>
+            <div class="plan-price"><sup>$</sup>150</div>
+            <p class="plan-price-note">USD · pago único</p>
+            <p class="plan-recurrence">Sin cuota mensual</p>
+            <a href="#contacto" class="btn-card btn-card-ghost">Contratar</a>
+            <ul class="feature-list">
+              <li><span class="check"></span>Inicio, Nosotros, Servicios, Contacto</li>
+              <li><span class="check"></span>Navegación entre secciones</li>
+              <li><span class="check"></span>Formulario de contacto</li>
+              <li><span class="check"></span>100% responsive</li>
+              <li><span class="check"></span>SEO básico configurado</li>
+              <li><span class="check"></span>Código listo para subir</li>
+              <li><span class="check"></span>Entrega en 7 días hábiles</li>
+              <li><span class="check"></span>2 rondas de revisión</li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Web + Hosting & Mant. (precio cambia con sub-toggle) -->
+          <div class="price-card featured">
+            <div class="featured-badge">⭐ Más popular</div>
+            <p class="plan-name">Web + Hosting & Mantenimiento</p>
+            <p class="plan-tag">Todo incluido · Sin preocupaciones</p>
+
+            <!-- Precio MENSUAL -->
+            <div class="price-display price-mensual active">
+              <div class="plan-price"><sup>$</sup>150</div>
+              <p class="plan-price-note">USD · pago único inicial</p>
+              <p class="plan-recurrence">+ $55 / mes</p>
+            </div>
+
+            <!-- Precio ANUAL -->
+            <div class="price-display price-anual">
+              <div class="plan-price"><sup>$</sup>150</div>
+              <p class="plan-price-note">USD · pago único inicial</p>
+              <p class="plan-recurrence">+ $528 / año <small style="font-weight:400; font-size:.8em;">(~$44/mes)</small></p>
+              <p class="plan-saving">Ahorrás $132 vs. mensual</p>
+            </div>
+
+            <a href="#contacto" class="btn-card btn-card-solid">Contratar</a>
+            <ul class="feature-list">
+              <li><span class="check"></span>Todo lo de Solo Página Web</li>
+              <li><span class="check"></span>Hosting rápido incluido</li>
+              <li><span class="check"></span>Certificado SSL gratis</li>
+              <li><span class="check"></span>Dominio propio (primer año)</li>
+              <li><span class="check"></span>Actualizaciones y nuevas secciones</li>
+              <li><span class="check"></span>Revisión SEO mensual</li>
+              <li><span class="check"></span>Backups automáticos</li>
+              <li><span class="check"></span>Soporte con respuesta en 24 hs</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+           ACTUALIZAR WEB (sin precio)
+      ══════════════════════════════════════ -->
+      <div class="pricing-group" id="group-actualizar">
+        <div class="pricing-grid">
+
+          <div class="price-card">
+            <span class="budget-icon">📝</span>
+            <p class="plan-name">Actualización de Contenido</p>
+            <p class="plan-tag">Mejora rápida · Pago único</p>
+            <p class="budget-label">Actualizamos textos, imágenes y secciones de tu web existente sin cambiar el diseño base.</p>
+            <a href="#contacto" class="btn-card btn-card-ghost">Pedir presupuesto</a>
+            <ul class="feature-list">
+              <li><span class="check"></span>Nuevos textos y copy</li>
+              <li><span class="check"></span>Cambio de imágenes</li>
+              <li><span class="check"></span>Actualización de colores / tipografía</li>
+              <li><span class="check"></span>Revisión de formularios</li>
+              <li><span class="check"></span>Optimización de velocidad básica</li>
+            </ul>
+          </div>
+
+          <div class="price-card featured">
+            <div class="featured-badge">⭐ Más solicitado</div>
+            <span class="budget-icon">🎨</span>
+            <p class="plan-name">Rediseño Parcial</p>
+            <p class="plan-tag">Renovación de secciones clave · Pago único</p>
+            <p class="budget-label">Modernizamos las secciones más importantes de tu sitio manteniendo lo que ya funciona.</p>
+            <a href="#contacto" class="btn-card btn-card-solid">Pedir presupuesto</a>
+            <ul class="feature-list">
+              <li><span class="check"></span>Todo lo de Actualización</li>
+              <li><span class="check"></span>Rediseño de secciones seleccionadas</li>
+              <li><span class="check"></span>Nuevas secciones si es necesario</li>
+              <li><span class="check"></span>Mejora de SEO on-page</li>
+              <li><span class="check"></span>Optimización mobile</li>
+              <li><span class="check"></span>2 rondas de revisión</li>
+            </ul>
+          </div>
+
+          <div class="price-card">
+            <span class="budget-icon">🚀</span>
+            <p class="plan-name">Rediseño Completo</p>
+            <p class="plan-tag">Renovación total · Pago único</p>
+            <p class="budget-label">Tu sitio de cero con nuevo diseño, nueva estructura y optimizaciones completas de performance y SEO.</p>
+            <a href="#contacto" class="btn-card btn-card-ghost">Pedir presupuesto</a>
+            <ul class="feature-list">
+              <li><span class="check"></span>Nuevo diseño desde cero</li>
+              <li><span class="check"></span>Nueva arquitectura de contenido</li>
+              <li><span class="check"></span>SEO completo optimizado</li>
+              <li><span class="check"></span>Velocidad y rendimiento máximos</li>
+              <li><span class="check"></span>Nuevas funcionalidades</li>
+              <li><span class="check"></span>Revisiones ilimitadas</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── FAQ ── -->
+  <section id="faq" class="section">
+    <h2 class="section-title">Preguntas frecuentes</h2>
+    <p class="section-sub">Respondemos las dudas más comunes antes de empezar.</p>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q">
+          ¿Necesito saber programar para tener mi página?
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Para nada. Nosotros nos encargamos de todo el proceso técnico. Vos solo compartís tu información, logo, colores y nos decís qué querés transmitir. Nosotros lo construimos y te lo entregamos funcionando.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          ¿En qué plataforma puedo subir la página?
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">En cualquiera: GitHub Pages (gratuito), Netlify, Vercel, o tu propio hosting. Si elegís un plan con hosting, nosotros nos encargamos de todo — subida, dominio y SSL incluidos.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          ¿Puedo cambiar de mensual a anual después de contratar?
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Sí. Podés empezar con el plan mensual y pasarte al anual cuando quieras para aprovechar el descuento. También podés cancelar el plan mensual en cualquier momento, sin penalidades ni contratos largos.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          ¿Cuánto tarda en estar lista mi página?
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Las landing pages se entregan en 3 días hábiles. Las páginas web completas en 7 días hábiles. El tiempo comienza una vez que recibimos toda la información necesaria (textos, logo, imágenes, colores).</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          ¿Cómo funciona el presupuesto para actualizar mi web?
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Escribinos con el link de tu web actual y contanos qué querés mejorar. En menos de 24 horas te enviamos un presupuesto detallado y sin compromiso, adaptado exactamente a lo que necesitás.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          ¿Qué pasa si no me gusta el diseño?
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Todos los planes incluyen al menos 2 rondas de revisiones. Presentamos un borrador antes de entregar la versión final. Trabajamos hasta que estés conforme con el resultado.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── CONTACTO ── -->
+  <section id="contacto">
+    <div class="cta-final">
+      <h2>¿Listo para tener tu página web?</h2>
+      <p>Escribinos por email y en menos de 24 horas te enviamos un presupuesto sin compromiso. Sin tecnicismos, sin sorpresas en el precio.</p>
+      <div class="cta-buttons">
+        <a href="mailto:contacto@agentdigitalpro.com" class="btn-email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          contacto@agentdigitalpro.com
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>© 2026 AGenT Digital Pro · Hecho con ♥ en LATAM · <a href="mailto:contacto@agentdigitalpro.com">contacto@agentdigitalpro.com</a></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

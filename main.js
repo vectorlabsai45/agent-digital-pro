@@ -41,26 +41,30 @@ document.querySelectorAll('.faq-q').forEach(btn => {
   });
 });
 
-// ── Formulario de contacto (Netlify Forms)
+// ── Formulario de contacto → WhatsApp
+const WA_NUMBER = '59896285106';
+
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
-  contactForm.addEventListener('submit', async (e) => {
+  contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    const btn = document.getElementById('submitBtn');
-    const originalHTML = btn.innerHTML;
-    btn.disabled = true;
-    btn.innerHTML = 'Enviando...';
-    try {
-      await fetch('/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams(new FormData(contactForm)).toString(),
-      });
-      document.getElementById('formSuccess').style.display = 'block';
-      contactForm.reset();
-    } catch {
-      btn.disabled = false;
-      btn.innerHTML = originalHTML;
-    }
+
+    const data     = new FormData(contactForm);
+    const nombre   = data.get('nombre')   || '';
+    const email    = data.get('email')    || '';
+    const servicio = data.get('servicio') || 'No especificado';
+    const mensaje  = data.get('mensaje')  || '';
+
+    const texto = encodeURIComponent(
+      `Hola, me contacto desde agentdigitalpro.com\n\n` +
+      `*Nombre:* ${nombre}\n` +
+      `*Email:* ${email}\n` +
+      `*Servicio:* ${servicio}\n` +
+      `*Mensaje:* ${mensaje}`
+    );
+
+    window.open(`https://wa.me/${WA_NUMBER}?text=${texto}`, '_blank');
+    document.getElementById('formSuccess').style.display = 'block';
+    contactForm.reset();
   });
 }
